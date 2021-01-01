@@ -7,6 +7,6 @@
 4. 電源が入るので、"Green Power Good LED"の点灯、その一秒後の"Blue Done LED"の点灯を確認する。
 5. （任意の）デバイスマネージャーを利用して、COMポートの設定を 115200/8/n/1/n にする。**このとき GTKTerm などのソフトが利用できる。また、COMポートは初期設定で指定の番号に一致していた。**
 6. COMポートの設定の変更がある場合、"RST button (SW2)"を押してリセットする。COMポートの設定を変更していない場合は不要。
-7. 再起動するとターミナルが、Wind Rivver Pulser Linux をブートする。**初回起動時は [Wind River Pulsar Linux Quick Start Guide ](https://www.avnet.com/opasdata/d120001/medias/docus/178/QSC-WRPL-AZSOM-G-V1.pdf) を参照のこと。**
+7. 再起動するとターミナルが、Wind Rivver Pulsar Linux をブートする。**初回起動時は [Wind River Pulsar Linux Quick Start Guide ](https://www.avnet.com/opasdata/d120001/medias/docus/178/QSC-WRPL-AZSOM-G-V1.pdf) を参照のこと。**
 8.   When you are done with Pulsar Linux, enter “poweroff” and allow the shutdown to complete before removing power.
 9.   For QSPI boot, please go to www.microzed.org and download “MicroZed Getting Started Guide”.

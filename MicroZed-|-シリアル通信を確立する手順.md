@@ -5,12 +5,12 @@
 2. Kit に同封のプリプログラムされた SD カードを差し込む（製品版の場合には、ここでこれ相当の SD カードが必要と思われる）。
 3. Kit に同封の USB ケーブルを接続する。
 4. 電源が入るので、"Green Power Good LED"の点灯、その一秒後の"Blue Done LED"の点灯を確認する。
-5. デバイスマネージャー`Gtkterm` （または任意のデバイスマネージャー）を**Rootの権限で**起動し、次のようにCOMポートの設定をする。
-  1.  MicroZedデバイス名を確認し、接続するUSBポートを指定する。該当のUSBポートは例えば `/dev/ttyUSB*` などで認識されてる。該当のデバイス名が正しいかを調べるには、書きの様なコマンドが利用できる：
+5. デバイスマネージャー`Gtkterm` （または任意のデバイスマネージャー）を**Rootの権限で**起動し、次のようにCOMポートの設定をする(オーナーが root:dialout なので、ユーザを dialout グループに追加するほうが sudo を省略できるのではやい)。
+  1.  MicroZedデバイス名を確認し、接続するUSBポートを指定する。該当のUSBポートは例えば `/dev/ttyUSB*` などで認識されてる。（該当のデバイス名が正しいかは、例えば次のコマンドを順に実行して確認できる：
       `sudo modprobe -r cp210x`
       `ls -l /dev/ttyUSB*`
       `sudo modprobe cp210x`
-      `ls -l /dev/ttyUSB*`
+      `ls -l /dev/ttyUSB*`）
    2. その他の通信の設定を 115200/8/none/1/none にする(※初期設定と一致していることがある)。**
 6. COMポートの設定の変更がある場合、"RST button (SW2)"を押してリセットする。COMポートの設定を変更していない場合は不要。
 7. 再起動するとターミナルが、Wind Rivver Pulsar Linux をブートする。**初回起動時は [Wind River Pulsar Linux Quick Start Guide ](https://www.avnet.com/opasdata/d120001/medias/docus/178/QSC-WRPL-AZSOM-G-V1.pdf) を参照のこと。**
